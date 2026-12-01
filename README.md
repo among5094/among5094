@@ -18,6 +18,26 @@
 - ✨ **Motto:** Don't be afraid, just give it a try!
 
 <br>
+
+## 🚀 Featured Projects
+
+### 🐾 [졸업작품 캡스톤01 | WithPet | 반려인 커뮤니티 애플리케이션](https://github.com/among5094/Capstone01)
+
+- 반려인 간 정보 공유와 소통을 위한 안드로이드 애플리케이션으로 YOLOv5s 기반 반려동물 객체 탐지 기능을 적용했습니다.
+- 담당 역할: 팀장, AI 학습 데이터 준비 및 객체 탐지 모델 개발, TensorFlow Lite를 활용한 Android 적용
+- Tech Stack: Python, PyTorch, YOLOv5s, TensorFlow Lite, Android Studio, Firebase
+
+### ♻️ [졸업작품 캡스톤02 | 쏙쏙분리 | AI 기반 분리수거 및 텀블러 인증 애플리케이션](https://github.com/among5094/Capstone02)
+
+- 올바른 분리배출 정보와 사용자 간 커뮤니티 기능을 제공하고 YOLOv5s 기반 객체 탐지를 활용해 텀블러 사용을 인증하는 안드로이드 애플리케이션입니다.
+- 담당 역할: 팀장, 이미지 데이터 전처리 및 증강, YOLOv5s 모델 학습, TensorFlow Lite 변환 및 Android 추론 기능 구현
+- Tech Stack: Python, PyTorch, YOLOv5s, TensorFlow Lite, Java, Android Studio
+
+
+
+---
+
+
 <br>
 
 ## 🛠️ Tech Stack
