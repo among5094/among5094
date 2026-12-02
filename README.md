@@ -13,18 +13,17 @@
 
 - 🎓 **Major:** Computer Science
 - 💻 **Interests:** Software Development, AI, Data Analysis
-- 🌷 **Hobbies:** Ballet🩰, Fitness🏋🏼‍♂️, Traveling ✈
+- 🌷 **Hobbies:** Ballet🩰, Fitness🏋🏼‍♂️, Traveling ✈️, reading 📖
 - 🎯 **Goal:** Be happy in every moment.
 - ✨ **Motto:** Don't be afraid, just give it a try!
-- 🌐 **Personal Website:** [Visit my website](https://among5094.github.io/aboutMe/)
 
 <br>
 
-## 🌈 Personal Website
-<p> A little space about me, my hobbies, and projects. </p>
+## 🌐 Personal Website
+<p> A website about me! built by me 🫶 </p>
 
 <p>
-  <a href="여기에 기존 홈페이지 주소 입력">
+  <a href="[여기에 기존 홈페이지 주소 입력](https://among5094.github.io/aboutMe/)">
     <img src="https://img.shields.io/badge/Visit_My_Website-B6A0E7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Website">
   </a>
 </p>
