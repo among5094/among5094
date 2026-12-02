@@ -20,13 +20,10 @@
 <br>
 
 ## 🌐 Personal Website
-<p> A website about me! built by me 🫶 </p>
 
-<p>
-  <a href="[여기에 기존 홈페이지 주소 입력](https://among5094.github.io/aboutMe/)">
-    <img src="https://img.shields.io/badge/Visit_My_Website-B6A0E7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit My Website">
-  </a>
-</p>
+- A website about me! built by me 🫶 <br>
+- [![Visit My Website](https://img.shields.io/badge/Visit_My_Website-B6A0E7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://among5094.github.io/aboutMe/)
+
 
 <br>
 
